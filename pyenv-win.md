@@ -23,5 +23,6 @@ win -> 설정 -> 고급시스템 설정 -> 환경 변수
 **4. global/local python set**
 
 _pyenv global 3.7.4_
+
 _pyenv local 3.7.4_
 
