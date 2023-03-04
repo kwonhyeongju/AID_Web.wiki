@@ -2,7 +2,7 @@
 
 _pip install pipenv_
 
-**2. 가상환경에서 사용할 python 설정
+**2. 가상환경에서 사용할 python 설정**
 
 _pipenv --python 3.7.4_
 
