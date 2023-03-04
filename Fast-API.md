@@ -10,6 +10,7 @@ _pip install "uvicorn[standard]"_  # uvicorn 설치
 **2.cmd 경로 변경**
 
 _cd '경로'_ # 경로이동
+
 _dir_  # 목록 확인
 
 **2.파이썬 패키지 설치**
@@ -19,6 +20,7 @@ _pip install fastapi_
 _pip install uvicorn_
 
 **2.서버 실행**
+
 _uvicorn main:app --reload_
 
 [ http://127.0.0.1:8000/items/5?q=test]( http://127.0.0.1:8000/items/5?q=test) 에 접속 시
