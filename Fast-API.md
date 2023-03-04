@@ -1,7 +1,7 @@
 **1.프로젝트 디렉터리 만들고 패키지 설치**
 _python3 -m venv venv_  # 파이썬 가상환경 만들기
 
-_source ./venv/bin/activate_  # 가상환경 활성화
+'''source ./venv/bin/activate_ ''' # 가상환경 활성화
 
 _pip install fastapi==0.74.1_  # fastapi 설치
 
