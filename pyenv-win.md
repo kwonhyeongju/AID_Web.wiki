@@ -1,6 +1,6 @@
 **1. cmd 창에서 pyenv-win 설치**
 
-_pip install pyenv-win --target %USERPROFILE%\.pyenv_
+```pip install pyenv-win --target %USERPROFILE%\.pyenv```
 
 **2. 해당 path를 환경변수에 추가**
 
@@ -22,8 +22,8 @@ win -> 설정 -> 고급시스템 설정 -> 환경 변수
 
 **4. global/local python set**
 
-_pyenv global 3.7.4_
+```pyenv global 3.7.4```
 
-_pyenv local 3.7.4_
+```pyenv local 3.7.4```
 
 
