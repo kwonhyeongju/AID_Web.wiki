@@ -1,10 +1,10 @@
 **1. pipenv 설치**
 
-_pip install pipenv_
+```pip install pipenv```
 
 **2. 가상환경에서 사용할 python 설정**
 
-_pipenv --python 3.7.4_
+```pipenv --python 3.7.4```
 
 
 
@@ -12,4 +12,4 @@ _pipenv --python 3.7.4_
 
 
 **ps**
-_pipenv run python --version_  ; 가상환경에서의 python 버전 확인
+```pipenv run python --version``` ; 가상환경에서의 python 버전 확인
