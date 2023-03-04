@@ -23,6 +23,7 @@ _uvicorn main:app --reload_
 
 [ http://127.0.0.1:8000/items/5?q=test]( http://127.0.0.1:8000/items/5?q=test) 에 접속 시
 아래와 같이 JSON 응답이 오면 성공
+
 _{
   "item_id": 5,
   "q": "test"
