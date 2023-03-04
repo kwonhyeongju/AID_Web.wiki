@@ -20,4 +20,8 @@ win -> 설정 -> 고급시스템 설정 -> 환경 변수
 **3. 설치 후 cmd 에서 pyenv 입력 확인**
 ![image](https://user-images.githubusercontent.com/112923172/222881496-805f3bf1-2bd7-41b4-b6ee-2e7ec7d4322e.png)
 
+**4. global/local python set**
+
+_pyenv global 3.7.4_
+_pyenv local 3.7.4_
 
